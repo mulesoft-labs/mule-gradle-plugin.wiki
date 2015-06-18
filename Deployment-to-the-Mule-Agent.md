@@ -7,6 +7,8 @@ The plugin has the ability of deploying through the agent's API and deploy to bo
 The following is a complete example of its DSL.
 
 ```groovy
+apply plugin: 'mule-agent'
+
 muleAgent.environments {
     development cluster {
         node1 baseUrl: 'http://10.11.10.11:9999/mule'
