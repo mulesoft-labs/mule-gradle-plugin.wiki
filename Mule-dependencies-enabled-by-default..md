@@ -26,7 +26,8 @@ The list of modules can be obtained at any time by running the `muleDeps` task.
 
 ## Core libs EE (mule.eeCoreLibs) 
 * `core-ee`
-Modules EE (mule.eeModules): 
+
+## Modules EE (mule.eeModules)
 * `spring-config-ee`
 * `data-mapper`
 * `boot-ee`
