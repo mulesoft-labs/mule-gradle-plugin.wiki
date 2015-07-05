@@ -33,4 +33,4 @@ Modules EE (mule.eeModules):
 * `batch-ee`
 
 ## Transports EE (mule.eeTransports)
-None EE transports are enabled by default.
+No EE transports are enabled by default.
